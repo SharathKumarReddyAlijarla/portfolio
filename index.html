@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="Sharath Kumar Reddy Alijarla builds Python systems for industrial computer vision, applied machine learning, and LLM applications.">
+  <meta property="og:title" content="Sharath Alijarla | AI Developer &amp; ML Engineer">
+  <meta property="og:description" content="Sharath Kumar Reddy Alijarla builds Python systems for industrial computer vision, applied machine learning, and LLM applications.">
+  <meta property="og:type" content="website">
+  <title>Sharath Alijarla | AI Developer &amp; ML Engineer</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+<script src="/portfolio/static/script.js" defer></script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <div class="hero-identity">
+            
+            <span class="profile-frame">
+              <img class="profile-portrait" src="/portfolio/static/assets/linkedin-profile.jpeg" alt="Sharath Kumar Reddy Alijarla" width="400" height="400">
+            </span>
+            
+            <p class="eyebrow hero-location">
+              <span>AI developer &amp; ML engineer</span>
+              <span class="location-separator" aria-hidden="true"></span>
+              <span class="hero-city">Siegen, Germany</span>
+            </p>
+          </div>
+          <h1 id="hero-title">Sharath Kumar <span>Reddy Alijarla</span></h1>
+          <p class="hero-role">Python engineer for industrial AI.</p>
+          <p class="hero-description">I build computer vision and machine learning systems for factory inspection, from model training to deployment on customer hardware.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#work">View selected work</a>
+            <a class="button button-outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img
+            src="/portfolio/static/assets/machine-vision.jpg"
+            alt="An industrial camera inspecting a glass bottle on a conveyor"
+            width="1448" height="1086" fetchpriority="high"
+          >
+          <figcaption><span>Machine vision</span><span>Concept illustration</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="proof-bar">
+      <ul class="shell proof-list" aria-label="Career highlights">
+        <li><strong>~1–30 ms</strong><span>Inference in industrial image classification</span></li>
+        <li><strong>4 workflows</strong><span>In one production inspection platform</span></li>
+        <li><strong>Fraunhofer IWES</strong><span>Deep learning for wind turbine simulation</span></li>
+      </ul>
+    </div>
+
+    <section class="section shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow">Featured work</p>
+        <h2 id="work-title">Industrial AI &amp; applied research</h2>
+      </div>
+
+      <article class="studio-case" aria-labelledby="studio-title">
+        <div class="studio-overview">
+          <p class="eyebrow">SYSCONA Kontrollsysteme · Industrial inspection</p>
+          <h3 id="studio-title">SYSCONA<br>AI Studio</h3>
+          <p>I built a no-code Python desktop application that lets inspection teams prepare datasets, train and validate models, and deploy them to customer equipment.</p>
+          <dl class="case-evidence">
+            <div>
+              <dt>My role</dt>
+              <dd>Designed the PyQt5 interface, isolated long-running jobs in background workers, and packaged offline CPU and GPU installers.</dd>
+            </div>
+            <div>
+              <dt>In production</dt>
+              <dd>Used at customer sites and integrated with SYSCONA’s image-processing software.</dd>
+            </div>
+          </dl>
+          <ul class="tags" aria-label="Technologies">
+  <li>ONNX Runtime</li><li>TensorRT</li><li>OpenVINO</li>
+</ul>
+          <a class="read-more" href="/portfolio/projects/syscona-ai-studio" aria-label="Read more about SYSCONA AI Studio">Read more</a>
+        </div>
+        <div class="studio-workflows">
+          <h4>Inspection workflows</h4>
+          
+          <details class="workflow-item" id="classification" open>
+            <summary><span>Real-time classification</span><span class="disclosure" aria-hidden="true"></span></summary>
+            <div class="workflow-body">
+              <p>Configurable PyTorch pipelines with pretrained ResNet, VGG, and DenseNet backbones. I compared speed and accuracy, then added confusion matrices and Grad-CAM to help diagnose classification errors.</p>
+              <p class="workflow-result">ResNet gave the strongest speed–accuracy trade-off, with roughly 1–30 ms inference.</p>
+              <ul class="tags" aria-label="Technologies">
+  <li>PyTorch</li><li>CUDA</li><li>Grad-CAM</li><li>ONNX</li>
+</ul>
+              <a class="read-more" href="/portfolio/projects/classification" aria-label="Read more about Fast decisions for industrial vision">Read more</a>
+            </div>
+          </details>
+          
+          <details class="workflow-item" id="anomaly">
+            <summary><span>Anomaly detection</span><span class="disclosure" aria-hidden="true"></span></summary>
+            <div class="workflow-body">
+              <p>Benchmarked PatchCore, PaDiM, and FastFlow on detection quality, inference speed, and deployability, then integrated the workflow into the same production platform.</p>
+              <p class="workflow-result">Unsupervised inspection across varied customer hardware</p>
+              <ul class="tags" aria-label="Technologies">
+  <li>Anomalib</li><li>PatchCore</li><li>PaDiM</li><li>FastFlow</li>
+</ul>
+              <a class="read-more" href="/portfolio/projects/anomaly" aria-label="Read more about Detecting defects without defect labels">Read more</a>
+            </div>
+          </details>
+          
+          <details class="workflow-item" id="detection">
+            <summary><span>Detection &amp; segmentation</span><span class="disclosure" aria-hidden="true"></span></summary>
+            <div class="workflow-body">
+              <p>Built a YOLO workflow for object detection, oriented boxes, and instance segmentation with custom annotation tools and detailed per-class validation.</p>
+              <p class="workflow-result">Training, threshold tuning, visualization, and export in one flow</p>
+              <ul class="tags" aria-label="Technologies">
+  <li>Ultralytics YOLO</li><li>OpenCV</li><li>mAP</li><li>NMS</li>
+</ul>
+              <a class="read-more" href="/portfolio/projects/detection" aria-label="Read more about From upright objects to irregular shapes">Read more</a>
+            </div>
+          </details>
+          
+          <details class="workflow-item" id="ocr">
+            <summary><span>Industrial OCR</span><span class="disclosure" aria-hidden="true"></span></summary>
+            <div class="workflow-body">
+              <p>Combined text-region detection with PaddleOCR recognition, assisted labeling, ROI rectification, fine-tuning, validation, and deployable ONNX recognizers.</p>
+              <p class="workflow-result">Offline CPU and GPU installers for combined detection and recognition</p>
+              <ul class="tags" aria-label="Technologies">
+  <li>PaddleOCR</li><li>YOLO</li><li>ONNX Runtime</li><li>PyQt5</li>
+</ul>
+              <a class="read-more" href="/portfolio/projects/ocr" aria-label="Read more about Reading labels, serials, and date codes">Read more</a>
+            </div>
+          </details>
+          
+        </div>
+      </article>
+
+      <article class="research-case" aria-labelledby="research-title">
+        <figure class="research-figure">
+          <img
+            src="/portfolio/static/assets/offshore-wind.jpg"
+            alt="Offshore wind turbines above a blue sea"
+            width="1672" height="941" loading="lazy"
+          >
+          <figcaption>Concept illustration</figcaption>
+        </figure>
+        <div class="research-copy">
+          <p class="eyebrow">Fraunhofer IWES · Master’s thesis</p>
+          <h3 id="research-title">Predicting wind turbine performance</h3>
+          <p>I built LSTM and invertible neural network models using large-scale time-series simulation data. I prepared the datasets, tuned training, and compared the models using MAE, MSE, RMSE, and R².</p>
+          <ul class="tags" aria-label="Technologies">
+  <li>Python</li><li>PyTorch</li><li>Time-series modeling</li><li>LSTM</li><li>FrEIA</li>
+</ul>
+          <a class="read-more" href="/portfolio/projects/wind-turbine-performance-prediction" aria-label="Read more about Predicting wind turbine performance">Read more</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section shell university-section" id="university" aria-labelledby="university-title">
+      <div class="section-heading">
+        <p class="eyebrow">M.Sc. Mechatronics</p>
+        <h2 id="university-title">Universität Siegen projects</h2>
+      </div>
+      <div class="university-grid">
+        
+        <article class="university-card">
+          <p class="eyebrow">Machine learning research · Apr–Jul 2023</p>
+          <h3>Siamese neural network architecture study</h3>
+          <p>Compared shared CNN and MLP encoders on MNIST image-pair similarity, varying depth, learning rate, and weight initialization.</p>
+          <ul class="tags" aria-label="Technologies">
+  <li>Python</li><li>TensorFlow</li><li>Keras</li><li>MNIST</li>
+</ul>
+          <a class="read-more" href="/portfolio/projects/siamese-network-architecture-study" aria-label="Read more about Siamese neural network architecture study">Read more</a>
+        </article>
+        
+        <article class="university-card">
+          <p class="eyebrow">Academic software project · Jun 2022–Jan 2023</p>
+          <h3>OpenML regression bot</h3>
+          <p>Built a command-line tool that turns an OpenML task ID into a repeatable regression experiment with preprocessing, model tuning, and optional result upload.</p>
+          <ul class="tags" aria-label="Technologies">
+  <li>Python</li><li>scikit-learn</li><li>OpenML</li><li>ConfigSpace</li>
+</ul>
+          <a class="read-more" href="/portfolio/projects/openml-regression-bot" aria-label="Read more about OpenML regression bot">Read more</a>
+        </article>
+        
+      </div>
+      <p class="university-thesis">Master’s thesis with Fraunhofer IWES <a class="text-link" href="/portfolio/projects/wind-turbine-performance-prediction">Predicting wind turbine performance</a></p>
+    </section>
+
+    <section class="section shell" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Background</p>
+        <h2 id="experience-title">Experience &amp; education</h2>
+      </div>
+      <div class="experience-grid">
+        <div class="experience-list">
+          
+          <article class="experience-item">
+            <p class="date-label">Jul 2025 – Dec 2026</p>
+            <div>
+              <h3>AI Developer</h3>
+              <p class="organization">SYSCONA Kontrollsysteme GmbH · Freudenberg, Germany</p>
+              <p>Developed software for classification, anomaly detection, object detection, segmentation, and OCR in industrial quality inspection.</p>
+              <a class="read-more" href="/portfolio/experience/syscona-ai-developer" aria-label="Read more about AI Developer">Read more</a>
+            </div>
+          </article>
+          
+          <article class="experience-item">
+            <p class="date-label">Dec 2023 – Sep 2024</p>
+            <div>
+              <h3>Student assistant &amp; thesis researcher</h3>
+              <p class="organization">Fraunhofer IWES · Bremerhaven, Germany</p>
+              <p>Automated data preparation and visualization for wind turbine simulations before developing neural network models for my master’s thesis.</p>
+              <a class="read-more" href="/portfolio/experience/fraunhofer-iwes" aria-label="Read more about Student assistant &amp; thesis researcher">Read more</a>
+            </div>
+          </article>
+          
+        </div>
+        <div class="degree-list" aria-label="Degrees">
+          <article class="degree-card">
+            <p class="eyebrow">Master of Science · 2024</p>
+            <h3>Mechatronics</h3>
+            <p>Universität Siegen, Germany</p>
+            <p class="degree-detail">Focus on AI, machine learning, and data science · Thesis grade 1.7</p>
+          </article>
+          <article class="degree-card">
+            <p class="eyebrow">Bachelor of Technology · 2019</p>
+            <h3>Mechanical Engineering</h3>
+            <p>Vardhaman College of Engineering, India</p>
+            <p class="degree-detail">First Class with Distinction · 9.07 CGPA</p>
+          </article>
+        </div>
+      </div>
+      <div class="skill-strip" aria-label="Technical skills">
+        <div><h3>Machine learning &amp; vision</h3><p>Python, PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, PaddleOCR</p></div>
+        <div><h3>Deployment &amp; tooling</h3><p>ONNX Runtime, TensorRT, OpenVINO, CUDA, PyQt5, Docker, MLflow</p></div>
+        <div><h3>LLM &amp; data applications</h3><p>LangChain, FastAPI, Pydantic, FAISS, Pandas, SQL</p></div>
+      </div>
+    </section>
+
+    <section class="supplement shell" id="projects" aria-labelledby="projects-title">
+      <details class="project-archive">
+        <summary>
+          <h2 id="projects-title">Other Python projects</h2>
+          <span class="disclosure" aria-hidden="true"></span>
+        </summary>
+        <div class="archive-content">
+          <div class="archive-nav">
+            <nav class="project-filters" aria-label="Filter projects">
+              
+              <a href="/portfolio/?category=all#projects" aria-current="true">All</a>
+              
+              <a href="/portfolio/?category=llm#projects">LLM &amp; RAG</a>
+              
+              <a href="/portfolio/?category=ml#projects">ML &amp; data</a>
+              
+            </nav>
+            <a class="text-link" href="https://github.com/SharathKumarReddyAlijarla">Explore my GitHub</a>
+          </div>
+          <div class="project-list">
+            
+            <article class="project-row" data-category="llm">
+              <p class="eyebrow">RAG</p>
+              <div>
+                <h3>Offline assistant for technical manuals</h3>
+                <p>A local-first RAG system for PDF, DOCX, HTML, TXT, and Markdown manuals. It cleans and chunks documents, builds FAISS / SQLite indexes, and provides grounded answers with confidence scoring and a strict not-found fallback.</p>
+                <ul class="tags" aria-label="Technologies">
+  <li>FastAPI</li><li>Streamlit</li><li>FAISS</li><li>Ollama</li><li>MiniLM</li>
+</ul>
+                <a class="read-more" href="/portfolio/projects/rag-ai-assistant" aria-label="Read more about Offline assistant for technical manuals">Read more</a>
+              </div>
+              
+            </article>
+            
+            <article class="project-row" data-category="llm">
+              <p class="eyebrow">AGENT</p>
+              <div>
+                <h3>AI research assistant with tool calling</h3>
+                <p>A LangChain v1 command-line agent that decides when to use web search, Wikipedia, and file tools, then returns schema-validated research reports with automatic Anthropic or OpenAI provider selection.</p>
+                <ul class="tags" aria-label="Technologies">
+  <li>LangChain</li><li>Claude API</li><li>OpenAI API</li><li>Pydantic</li>
+</ul>
+                <a class="read-more" href="/portfolio/projects/ai-research-assistant" aria-label="Read more about AI research assistant with tool calling">Read more</a>
+              </div>
+              
+            </article>
+            
+            <article class="project-row" data-category="ml">
+              <p class="eyebrow">ML</p>
+              <div>
+                <h3>Fake Instagram profile detection</h3>
+                <p>ML and deep-learning classifiers for detecting fake profiles, with class-imbalance handling, feature engineering, and Optuna-driven hyperparameter optimization across multiple models.</p>
+                <ul class="tags" aria-label="Technologies">
+  <li>scikit-learn</li><li>TensorFlow</li><li>Optuna</li><li>Python</li>
+</ul>
+                <a class="read-more" href="/portfolio/projects/fake-instagram-profile-detection" aria-label="Read more about Fake Instagram profile detection">Read more</a>
+              </div>
+              
+              <p class="project-metric"><strong>92%</strong> best documented F1</p>
+              
+            </article>
+            
+            <article class="project-row" data-category="ml">
+              <p class="eyebrow">AUDIO</p>
+              <div>
+                <h3>Video accent classification</h3>
+                <p>A Streamlit app that downloads video, extracts speech, transcribes it with Whisper, and runs pretrained accent classification and speaker embedding extraction with SpeechBrain.</p>
+                <ul class="tags" aria-label="Technologies">
+  <li>Whisper</li><li>SpeechBrain</li><li>Streamlit</li><li>ECAPA-TDNN</li>
+</ul>
+                <a class="read-more" href="/portfolio/projects/video-accent-classification" aria-label="Read more about Video accent classification">Read more</a>
+              </div>
+              
+            </article>
+            
+            <article class="project-row" data-category="ml">
+              <p class="eyebrow">BI</p>
+              <div>
+                <h3>HR analytics in Power BI</h3>
+                <p>Interactive dashboards for employee attrition and performance trends, with source data cleaned and transformed using SQL and Python.</p>
+                <ul class="tags" aria-label="Technologies">
+  <li>Power BI</li><li>SQL</li><li>Python</li><li>Data transformation</li>
+</ul>
+                <a class="read-more" href="/portfolio/projects/power-bi-hr-analytics" aria-label="Read more about HR analytics in Power BI">Read more</a>
+              </div>
+              
+            </article>
+            
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-layout">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s talk about AI engineering.</h2>
+          <p>I’m interested in Python, computer vision, and applied machine learning roles.</p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/sharathalijarla/">LinkedIn</a>
+            <a href="https://github.com/SharathKumarReddyAlijarla">GitHub</a>
+            <a href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Download résumé</a>
+          </div>
+        </div>
+        <div class="contact-email">
+          <a class="button" href="mailto:sharathalijarla@yahoo.com">sharathalijarla@yahoo.com</a>
+          <button type="button" class="copy-email" data-email="sharathalijarla@yahoo.com" hidden>Copy email address</button>
+          <span class="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

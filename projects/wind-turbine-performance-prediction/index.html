@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="I built LSTM and invertible neural network models using large-scale time-series simulation data. I prepared the datasets, tuned training, and compared the models using MAE, MSE, RMSE, and R².">
+  <meta property="og:title" content="Predicting wind turbine performance | Sharath Alijarla">
+  <meta property="og:description" content="I built LSTM and invertible neural network models using large-scale time-series simulation data. I prepared the datasets, tuned training, and compared the models using MAE, MSE, RMSE, and R².">
+  <meta property="og:type" content="website">
+  <title>Predicting wind turbine performance | Sharath Alijarla</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+<header class="project-banner">
+  <div class="shell">
+    <a class="text-link back-link" href="/portfolio/#work">Back to portfolio</a>
+    <p class="eyebrow">Featured work</p>
+    <h1>Predicting wind turbine performance</h1>
+    <p class="project-lead">I built LSTM and invertible neural network models using large-scale time-series simulation data. I prepared the datasets, tuned training, and compared the models using MAE, MSE, RMSE, and R².</p>
+    <ul class="tags" aria-label="Technologies">
+  <li>Python</li><li>PyTorch</li><li>Time-series modeling</li><li>LSTM</li><li>FrEIA</li>
+</ul>
+  </div>
+</header>
+
+<div class="shell project-detail">
+  <div class="detail-body">
+    
+    <section class="detail-section" aria-labelledby="detail-1">
+      <h2 id="detail-1">Research question</h2>
+      <p>At Fraunhofer IWES and Universität Siegen, I investigated whether neural networks could predict wind turbine responses from multivariate simulation sequences. The outputs included generated power, rotor thrust, and rotor torque.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-2">
+      <h2 id="detail-2">Data and models</h2>
+      <p>I cleaned and normalized the simulation data, created temporal samples, and prepared training, validation, and test partitions. I compared an LSTM sequence model with a FrEIA-based invertible neural network and explored training settings such as AdamW and learning-rate scheduling.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-3">
+      <h2 id="detail-3">Evaluation</h2>
+      <p>I used MAE, MSE, RMSE, and R² alongside loss curves and actual-versus-predicted time-series plots. The plots helped reveal how models followed changing turbine behavior. My thesis received a grade of 1.7. The public overview omits numerical model results and confidential simulation data.</p>
+    </section>
+    
+  </div>
+  <aside class="detail-sidebar" aria-labelledby="detail-context">
+    <p class="eyebrow" id="detail-context">Project context</p>
+    <p class="detail-label">Fraunhofer IWES · Universität Siegen master’s thesis</p>
+    
+    
+    
+    <a class="button button-outline" href="https://github.com/SharathKumarReddyAlijarla/wind-turbine-performance-prediction">GitHub project overview</a>
+    
+  </aside>
+</div>
+
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

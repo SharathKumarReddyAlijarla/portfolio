@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="ML and deep-learning classifiers for detecting fake profiles, with class-imbalance handling, feature engineering, and Optuna-driven hyperparameter optimization across multiple models.">
+  <meta property="og:title" content="Fake Instagram profile detection | Sharath Alijarla">
+  <meta property="og:description" content="ML and deep-learning classifiers for detecting fake profiles, with class-imbalance handling, feature engineering, and Optuna-driven hyperparameter optimization across multiple models.">
+  <meta property="og:type" content="website">
+  <title>Fake Instagram profile detection | Sharath Alijarla</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+<header class="project-banner">
+  <div class="shell">
+    <a class="text-link back-link" href="/portfolio/?category=ml#projects">Back to portfolio</a>
+    <p class="eyebrow">Other Python projects</p>
+    <h1>Fake Instagram profile detection</h1>
+    <p class="project-lead">ML and deep-learning classifiers for detecting fake profiles, with class-imbalance handling, feature engineering, and Optuna-driven hyperparameter optimization across multiple models.</p>
+    <ul class="tags" aria-label="Technologies">
+  <li>scikit-learn</li><li>TensorFlow</li><li>Optuna</li><li>Python</li>
+</ul>
+  </div>
+</header>
+
+<div class="shell project-detail">
+  <div class="detail-body">
+    
+    <section class="detail-section" aria-labelledby="detail-1">
+      <h2 id="detail-1">The classification task</h2>
+      <p>This assessment compares models for predicting a genuine or fake profile label from eleven profile-level features. The published dataset contains 576 training records and 120 test records. Features include profile-picture availability, username characteristics, and account activity counts.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-2">
+      <h2 id="detail-2">Modeling and evaluation</h2>
+      <p>I compared logistic regression, random forests, and Keras neural networks. The experiments include feature scaling and selection, optional minority-class upsampling, and Optuna tuning for neural-network depth, width, dropout, and learning rate. I used classification reports, confusion matrices, and learning curves to compare the experiments.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-3">
+      <h2 id="detail-3">Documented result</h2>
+      <p>The best F1 score in the public results table is 92%, reached by the random forest, enhanced neural network, and tuned baseline. This result comes from one small held-out partition and does not establish performance on a wider population.</p>
+    </section>
+    
+  </div>
+  <aside class="detail-sidebar" aria-labelledby="detail-context">
+    <p class="eyebrow" id="detail-context">Project context</p>
+    <p class="detail-label">ML</p>
+    
+    
+    <p class="detail-metric"><strong>92%</strong> best documented F1</p>
+    
+    
+    <a class="button button-outline" href="https://github.com/SharathKumarReddyAlijarla/fake-instagram-profile-detection">View GitHub repository</a>
+    
+  </aside>
+</div>
+
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

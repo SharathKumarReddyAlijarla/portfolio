@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="A LangChain v1 command-line agent that decides when to use web search, Wikipedia, and file tools, then returns schema-validated research reports with automatic Anthropic or OpenAI provider selection.">
+  <meta property="og:title" content="AI research assistant with tool calling | Sharath Alijarla">
+  <meta property="og:description" content="A LangChain v1 command-line agent that decides when to use web search, Wikipedia, and file tools, then returns schema-validated research reports with automatic Anthropic or OpenAI provider selection.">
+  <meta property="og:type" content="website">
+  <title>AI research assistant with tool calling | Sharath Alijarla</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+<header class="project-banner">
+  <div class="shell">
+    <a class="text-link back-link" href="/portfolio/?category=llm#projects">Back to portfolio</a>
+    <p class="eyebrow">Other Python projects</p>
+    <h1>AI research assistant with tool calling</h1>
+    <p class="project-lead">A LangChain v1 command-line agent that decides when to use web search, Wikipedia, and file tools, then returns schema-validated research reports with automatic Anthropic or OpenAI provider selection.</p>
+    <ul class="tags" aria-label="Technologies">
+  <li>LangChain</li><li>Claude API</li><li>OpenAI API</li><li>Pydantic</li>
+</ul>
+  </div>
+</header>
+
+<div class="shell project-detail">
+  <div class="detail-body">
+    
+    <section class="detail-section" aria-labelledby="detail-1">
+      <h2 id="detail-1">What it does</h2>
+      <p>The command-line app accepts a research question and gives a LangChain agent tools for DuckDuckGo search, Wikipedia lookups, and saving local notes. The agent chooses tools based on the question.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-2">
+      <h2 id="detail-2">Provider selection and structured output</h2>
+      <p>I implemented environment-based selection for Anthropic and OpenAI with an optional model override. The final response is validated with Pydantic and returned as JSON containing a topic, summary, source URLs, and the tools used. Separate tool implementations keep lookup and file operations apart from terminal input and response parsing.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-3">
+      <h2 id="detail-3">Failure handling</h2>
+      <p>I added readable errors for missing provider configuration and failed lookups, along with filename sanitization for optional note saving. The app produces a structured summary in one turn. Claims and citations still need independent verification.</p>
+    </section>
+    
+  </div>
+  <aside class="detail-sidebar" aria-labelledby="detail-context">
+    <p class="eyebrow" id="detail-context">Project context</p>
+    <p class="detail-label">AGENT</p>
+    
+    
+    
+    <a class="button button-outline" href="https://github.com/SharathKumarReddyAlijarla/ai-research-assistant">View GitHub repository</a>
+    
+  </aside>
+</div>
+
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

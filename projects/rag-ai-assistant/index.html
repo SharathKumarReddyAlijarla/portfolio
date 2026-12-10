@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="A local-first RAG system for PDF, DOCX, HTML, TXT, and Markdown manuals. It cleans and chunks documents, builds FAISS / SQLite indexes, and provides grounded answers with confidence scoring and a strict not-found fallback.">
+  <meta property="og:title" content="Offline assistant for technical manuals | Sharath Alijarla">
+  <meta property="og:description" content="A local-first RAG system for PDF, DOCX, HTML, TXT, and Markdown manuals. It cleans and chunks documents, builds FAISS / SQLite indexes, and provides grounded answers with confidence scoring and a strict not-found fallback.">
+  <meta property="og:type" content="website">
+  <title>Offline assistant for technical manuals | Sharath Alijarla</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+<header class="project-banner">
+  <div class="shell">
+    <a class="text-link back-link" href="/portfolio/?category=llm#projects">Back to portfolio</a>
+    <p class="eyebrow">Other Python projects</p>
+    <h1>Offline assistant for technical manuals</h1>
+    <p class="project-lead">A local-first RAG system for PDF, DOCX, HTML, TXT, and Markdown manuals. It cleans and chunks documents, builds FAISS / SQLite indexes, and provides grounded answers with confidence scoring and a strict not-found fallback.</p>
+    <ul class="tags" aria-label="Technologies">
+  <li>FastAPI</li><li>Streamlit</li><li>FAISS</li><li>Ollama</li><li>MiniLM</li>
+</ul>
+  </div>
+</header>
+
+<div class="shell project-detail">
+  <div class="detail-body">
+    
+    <section class="detail-section" aria-labelledby="detail-1">
+      <h2 id="detail-1">The problem</h2>
+      <p>Technical manuals contain valuable operational information but can be difficult to search across formats. I built an assistant that retrieves relevant text and runs the answer model locally once the required models have been downloaded.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-2">
+      <h2 id="detail-2">Indexing and retrieval</h2>
+      <p>I implemented ingestion for PDF, DOCX, HTML, TXT, and Markdown, followed by cleaning and sentence-aware chunking with overlap. A MiniLM sentence-transformer encodes each chunk. FAISS HNSW finds nearby embeddings, and SQLite stores the chunk text and metadata for retrieval.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-3">
+      <h2 id="detail-3">Grounded answers and interfaces</h2>
+      <p>The FastAPI backend retrieves context and sends it to an Ollama model with instructions to answer from the manual. A Streamlit interface exposes the result. The application has a fallback for missing information and a low, medium, or high confidence label based on similarity. The label is a retrieval heuristic, and the project has no formal answer-quality benchmark.</p>
+    </section>
+    
+  </div>
+  <aside class="detail-sidebar" aria-labelledby="detail-context">
+    <p class="eyebrow" id="detail-context">Project context</p>
+    <p class="detail-label">RAG</p>
+    
+    
+    
+    <a class="button button-outline" href="https://github.com/SharathKumarReddyAlijarla/rag-ai-assistant">View GitHub repository</a>
+    
+  </aside>
+</div>
+
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

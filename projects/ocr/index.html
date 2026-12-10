@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="Combined text-region detection with PaddleOCR recognition, assisted labeling, ROI rectification, fine-tuning, validation, and deployable ONNX recognizers.">
+  <meta property="og:title" content="Reading labels, serials, and date codes | Sharath Alijarla">
+  <meta property="og:description" content="Combined text-region detection with PaddleOCR recognition, assisted labeling, ROI rectification, fine-tuning, validation, and deployable ONNX recognizers.">
+  <meta property="og:type" content="website">
+  <title>Reading labels, serials, and date codes | Sharath Alijarla</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+<header class="project-banner">
+  <div class="shell">
+    <a class="text-link back-link" href="/portfolio/#work">Back to portfolio</a>
+    <p class="eyebrow">Featured work</p>
+    <h1>Reading labels, serials, and date codes</h1>
+    <p class="project-lead">Combined text-region detection with PaddleOCR recognition, assisted labeling, ROI rectification, fine-tuning, validation, and deployable ONNX recognizers.</p>
+    <ul class="tags" aria-label="Technologies">
+  <li>PaddleOCR</li><li>YOLO</li><li>ONNX Runtime</li><li>PyQt5</li>
+</ul>
+  </div>
+</header>
+
+<div class="shell project-detail">
+  <div class="detail-body">
+    
+    <section class="detail-section" aria-labelledby="detail-1">
+      <h2 id="detail-1">Reading text on production images</h2>
+      <p>The pipeline reads serial numbers, part IDs, labels, and date codes. It first detects the regions that contain text, then prepares a crop for recognition. I built support for rotated regions and perspective correction so the recognizer receives a more readable input.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-2">
+      <h2 id="detail-2">Labeling and model development</h2>
+      <p>I used OCR predictions to help operators label images. Proposed text stays separate until a user reviews and accepts it as ground truth. The same workflow can prepare crops for fine-tuning PaddleOCR recognizers or export supported pretrained variants.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-3">
+      <h2 id="detail-3">Evaluation and delivery</h2>
+      <p>Validation measures exact string matches and normalized edit similarity, making it possible to distinguish a perfect read from a one-character error. I packaged detection and recognition for ONNX Runtime on CPU or CUDA, with modes for testing either stage in isolation or running both together and returning structured region-level results.</p>
+    </section>
+    
+  </div>
+  <aside class="detail-sidebar" aria-labelledby="detail-context">
+    <p class="eyebrow" id="detail-context">Project context</p>
+    <p class="detail-label">Industrial OCR</p>
+    
+    
+    
+    <a class="button button-outline" href="https://github.com/SharathKumarReddyAlijarla/syscona-ai-studio#ocr-studio">GitHub project overview</a>
+    
+  </aside>
+</div>
+
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

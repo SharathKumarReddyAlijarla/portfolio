@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="I built a no-code Python desktop application that lets inspection teams prepare datasets, train and validate models, and deploy them to customer equipment.">
+  <meta property="og:title" content="SYSCONA AI Studio | Sharath Alijarla">
+  <meta property="og:description" content="I built a no-code Python desktop application that lets inspection teams prepare datasets, train and validate models, and deploy them to customer equipment.">
+  <meta property="og:type" content="website">
+  <title>SYSCONA AI Studio | Sharath Alijarla</title>
+  <link rel="icon" href="/portfolio/static/assets/favicon.svg" type="image/svg+xml">
+  <script src="/portfolio/static/theme.js"></script>
+  <link rel="stylesheet" href="/portfolio/static/styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="/portfolio/">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span>Sharath Alijarla</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/portfolio/#work">Work</a>
+        <a href="/portfolio/#university">University</a>
+        <a href="/portfolio/#experience">Experience</a>
+        <a href="/portfolio/#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-outline header-resume" href="/portfolio/documents/Sharath_Alijarla_Resume.pdf" download>Résumé <span>PDF</span></a>
+        <button type="button" class="button button-outline theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label" aria-hidden="true">Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    
+<header class="project-banner">
+  <div class="shell">
+    <a class="text-link back-link" href="/portfolio/#work">Back to portfolio</a>
+    <p class="eyebrow">Featured work</p>
+    <h1>SYSCONA AI Studio</h1>
+    <p class="project-lead">I built a no-code Python desktop application that lets inspection teams prepare datasets, train and validate models, and deploy them to customer equipment.</p>
+    <ul class="tags" aria-label="Technologies">
+  <li>Python</li><li>PyQt5</li><li>ONNX Runtime</li><li>TensorRT</li><li>OpenVINO</li>
+</ul>
+  </div>
+</header>
+
+<div class="shell project-detail">
+  <div class="detail-body">
+    
+    <section class="detail-section" aria-labelledby="detail-1">
+      <h2 id="detail-1">The inspection problem</h2>
+      <p>Training a vision model involves several jobs that are easy to separate into scripts but difficult to hand over as a reliable workflow. I built a Windows application that keeps images, labels, dataset splits, model settings, checkpoints, and validation results together so inspection teams can repeat an experiment and understand what changed.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-2">
+      <h2 id="detail-2">From images to trained models</h2>
+      <p>I built tools to import and organize images, create classes and annotations, and save reproducible training, validation, and test splits. Operators could configure training, follow live loss and progress, and review errors visually. The same project structure supported classification, anomaly detection, object detection and segmentation, and OCR.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-3">
+      <h2 id="detail-3">Desktop architecture and deployment</h2>
+      <p>I designed the PyQt5 interface and moved training, validation, and inference into background workers to keep the application responsive. Process isolation contained native runtime failures and reduced conflicts between model frameworks. I built ONNX export and inference workflows and packaged separate offline Windows installers for CPU and NVIDIA GPU environments.</p>
+    </section>
+    
+    <section class="detail-section" aria-labelledby="detail-4">
+      <h2 id="detail-4">Production use</h2>
+      <p>The application was integrated with SYSCONA’s image-processing software and used at customer sites. The public overview describes the workflow and architecture. The application source, industrial datasets, and customer results are proprietary.</p>
+    </section>
+    
+  </div>
+  <aside class="detail-sidebar" aria-labelledby="detail-context">
+    <p class="eyebrow" id="detail-context">Project context</p>
+    <p class="detail-label">SYSCONA Kontrollsysteme · Industrial inspection</p>
+    
+    
+    
+    <a class="button button-outline" href="https://github.com/SharathKumarReddyAlijarla/syscona-ai-studio">GitHub project overview</a>
+    
+  </aside>
+</div>
+
+
+<section class="shell detail-related" aria-labelledby="related-title">
+  <h2 id="related-title">Explore the inspection workflows</h2>
+  <ul>
+    
+    <li><span>Real-time classification</span><a class="read-more" href="/portfolio/projects/classification" aria-label="Read more about Fast decisions for industrial vision">Read more</a></li>
+    
+    <li><span>Anomaly detection</span><a class="read-more" href="/portfolio/projects/anomaly" aria-label="Read more about Detecting defects without defect labels">Read more</a></li>
+    
+    <li><span>Detection &amp; segmentation</span><a class="read-more" href="/portfolio/projects/detection" aria-label="Read more about From upright objects to irregular shapes">Read more</a></li>
+    
+    <li><span>Industrial OCR</span><a class="read-more" href="/portfolio/projects/ocr" aria-label="Read more about Reading labels, serials, and date codes">Read more</a></li>
+    
+  </ul>
+</section>
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>© 2026 Sharath Kumar Reddy Alijarla</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
